@@ -15,3 +15,7 @@ else{
 }
 
 console.log("Your number is :"+ a)
+
+document.title = "Hey I am Rahul"
+
+document.body.style.background = "red"
