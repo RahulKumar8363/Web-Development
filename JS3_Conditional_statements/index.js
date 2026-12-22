@@ -122,5 +122,65 @@ else{
 
 */
  
-// pratices
+// pratices set
+// Q1. use logical operator to find whether the age of a person lies betwwn 10 and 20?
+ /*
+let age = 15;
+if( age >= 10 && age <= 20){
+    console.log("Age lies between the 10 and the 20")
+}
+else{
+    console.log("Age not lies b/w thw 10 and 20")
+}
+*/
 
+// Q2. Demonstarte the use of Switch case statements in javascript?
+/*
+let day = 3;
+
+switch(day){
+    case 1:
+        console.log("Monday");
+        break;
+    case 2:
+        console.log("Tuesday");
+        break;
+    case 3:
+        console.log("Wednesday") ;
+        break;
+    case 4:
+        console.log("Thrusday");
+        break;
+    case 5:
+        console.log("Friday");
+        break;
+
+    default:
+        console.log("Invaild Number");                 
+}
+*/
+
+// Q3. Write a JS program to find whether a number is divisible by 2 and 3?
+ /*
+let num = 30;
+if( num %2 ==0 && num %3==0){
+    console.log("Number is divide by 2 and 3")
+}
+else{
+    console.log("Numbers is not divide by 3 and 2")
+}
+*/
+
+// Q4. Write a js program to find the wheteher a number is divide by either 2 0r 3
+/*
+let num = 20;
+
+if (num % 2 === 0 || num % 3 === 0) {
+    console.log("Number is divisible by either 2 or 3");
+}
+else {
+    console.log("Number is not divisible by 2 or 3");
+}
+    */
+
+// Q5. Print "you can drive" or "You cannot drive" based on age being greater than 19 using ternary operator.
